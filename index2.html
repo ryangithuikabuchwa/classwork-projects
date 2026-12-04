@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Demo</title>
+    <title>JS</title>
 </head>
 <body>
-    <h2>JS for loops</h2>
-    <p id="demo"></p>
+    <h2>JS array methods</h2>
+    <h2>join() and pop()</h2>
+    <p id="myjoin"></p>
+    <p id="myfirstpop"></p>
+    <p id="mysecondpop"></p>
     <script>
-        var fruits = ["apple", "banana", "grapes", "strawberries", "mangoes", "jackfruits", "Pinaple", "strawberry"];
-        var text = "";
-        var i;
-        for(i = 0; i < fruits.length; i++){
-            text += fruits[i] + "<br>";
-        }
-        document.getElementById("demo").innerHTML = text;
+        var websites = ["Youtube", "Tiktok", "FaceBook", "WhatsApp"];
+        document.getElementById("myjoin").innerHTML = websites.join(" , ");
+        document.getElementById("myfirstpop").innerHTML = websites;
+        websites.pop();
+        document.getElementById("mysecondpop").innerHTML = websites;
     </script>
-    
 </body>
 </html>
