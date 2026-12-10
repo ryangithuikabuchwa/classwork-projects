@@ -3,39 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JavaScript</title>
+    <title>Premiums!</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>JS arrays</h2>
 
-    <p id="demo"></p>
-    <script>
+    <div class="menu">    
+    <h1>Our 3 Premiums</h1>
+    <p>Use JS and HTML DOM to Join in the Premiums</p>
+    <p class="KSH">To Visit, Get As low as 350 KES or 2.70$</p>
+    <div id="premium">
+        <div class="channel">Channel No. 1#: <span id="channel1"></span></div>
+        <div class="channel">Channel No. 2#: <span id="channel2"></span></div>
+        <div class="channel">Channel No. 3#: <span id="channel3"></span></div>
+        <div class="channel">total Channels: <span id="Total"></span></div>
+    </div>
+        <br>
 
-        var countrys = [
-            "USA",
-            "China",
-            "Russia",
-            "india",
-            "Mongolia",
-            "Pakistan",
-            "Kenya",
-            "Eygypt",
-            "Libya",
-            "Thailand",
-            "Vietnam",
-            "Austraila",
-            "New Zeland",
-            "Uganda",
-            "Kazakthstan",
-            "Canada",
-            "S. Korea",
-            "Japan",
-            "Solomon islands",
-            "Ethiopia",
-            "Bangledash",
-            "Somalia"
-        ];
-        document.getElementById("demo").innerHTML = countrys[3]
-    </script>
+        <button class="Join" onclick="openChannel()">Join!</button>
+
+        <p id="Channel-status"></p>
+
+
+
+
+        <script src="script.js"></script>
+</div>
 </body>
 </html>
